@@ -1,0 +1,7 @@
+# Deny everything by default — strictly public cover images only
+*
+!.gitignore
+!README.md
+!*.jpg
+!*.jpeg
+!*.png
